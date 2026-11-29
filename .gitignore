@@ -148,5 +148,17 @@ dmypy.json
 # папки со статикой и медиа
 media/
 
+# Testing
+build_tests/
+yap_testing
+html/img/img/
+# Письма, «отправленные» файловым бэкендом
 sent_emails/
 
+venv/
+db.sqlite3
+media/
+sent_emails/
+__pycache__/
+.DS_Store
+.vscode/
